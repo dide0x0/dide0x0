@@ -1,6 +1,6 @@
 
 <h1 align="center">
-  Hi there 👋 I'm Ali
+  Hi there  I'm Ali
 </h1>
 
 <p align="center">
