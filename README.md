@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**dide0x0/dide0x0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year school student with a strong interest in technology, cybersecurity, artificial intelligence, and business management.
 
-Here are some ideas to get you started:
+I've been discovering security vulnerabilities since the age of 10, and I actively work in Bug Bounty, web development, and building and programming projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas of Interest
+- 🔐 Cybersecurity & Bug Bounty
+- 🤖 Artificial Intelligence
+- 🌐 Web Development
+- 💻 Software & Project Development
+- 📊 Business Management Concepts
+
+### Programming
+- Working with 5 programming languages.
+
+### Languages
+- Arabic
+- English
+- Russian
+- Chinese (Learning)
+
