@@ -23,7 +23,7 @@
 
 ### 🛠️ Projects
 
-- **Память** — [pamyat](https://github.com/dide0x0/pamyat): a local-first CLI that imports WhatsApp, Telegram, Discord, Signal, and Slack chats into one SQLite file, with hybrid Arabic-aware search, local summaries, and an MCP server. `pip install pamyat`
+- **Память** — [pamyat](https://github.com/dide0x0/pamyat): a local-first CLI that imports WhatsApp, Telegram, Discord, Signal, and Slack chats (plus chat screenshots via local OCR) into one SQLite file, with hybrid Arabic-aware search, local summaries, and an MCP server. `pip install pamyat`
 - **NOXTRACE** — contributed validation hardening and engine fixes to the multi-engine security workbench.
 - **PneumaOS** — [PneumaOS](https://github.com/dide0x0/PneumaOS): NafsLogos, a deterministic freestanding systems language, and the small kernel and simulator that run it.
 
